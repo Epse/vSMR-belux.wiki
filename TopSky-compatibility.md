@@ -2,3 +2,7 @@ In the interest of compatibility with TopSky, we provide the command `.smr shift
 Running the command again will shift it back up.
 
 This setting is stored in the ASR.
+
+Be aware that selecting an RPS or even a symbol will _not_ be possible with TopSky enabled,
+even if you see the hover indicator appearing.
+There will also be an extra, undesired circle appearing on top of every RPS.
