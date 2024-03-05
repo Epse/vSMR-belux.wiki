@@ -1,4 +1,6 @@
-In the interest of compatibility with TopSky, we provide the command `.smr shift-top-bar`, which will shift the menubar down just far enough to let topsky draw its own menu bar.
+In the interest of compatibility with TopSky,
+we provide a feature to shift the top bar down just far enough to allow the TopSky bar to be drawn.
+This can be toggled from the Display menu or by the command `.smr shift-top-bar`
 Running the command again will shift it back up.
 
 This setting is stored in the ASR.
