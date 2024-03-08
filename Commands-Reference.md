@@ -42,5 +42,10 @@ These commands only work when on an active vSMR radar screen.
 
 `.smr shift-top-bar`
 </dt>
-<dd>Identical to the "Shift Top Bar" toggle under the Display menu, shifts the top bar down to allow for the TopSky bar.</dd>
+<dd>
+
+Identical to the "Shift Top Bar" toggle under the Display menu, shifts the top bar down to allow for the TopSky bar.
+See [[TopSky-compatibility]] for more information.
+
+</dd>
 </dl>
