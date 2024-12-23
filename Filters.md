@@ -20,3 +20,7 @@ Traffic that is assumed by another controller, but has an active handover coordi
 ## Show On Blocks
 
 This shows or hides TAGs for arrivals at the ASR airport that are withing 20 m of their assigned gate and at standstill.
+
+## Show NSTS
+
+Any aircraft without a ground status will have their tag shown or hidden depending on this setting. Ground status is the `STUP`, `PUSH`, `DEPA` etc.
