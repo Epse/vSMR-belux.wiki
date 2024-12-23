@@ -2,6 +2,7 @@ A new feature in belux-vSMR are filters. There are currently three of them:
 - Show Free
 - Show Not Mine
 - Show On Blocks
+- Show NSTS
 
 These filters hide or show the TAGs of aircraft groups, not their targets.
 
