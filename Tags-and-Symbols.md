@@ -41,11 +41,7 @@ Either of these can be manually acquired or released by using the Target menu in
 
 ### Back-up Tags
 
-Somewhat unrealistically, but very useful for the VATSIM environment, are the back-up tags.
-These appear roughly whenever a primary target is acquired (square symbol) and display only the callsign and any applicable RIMCAS errors (more on that later).
-These are very useful for sending contactme's or walloping, whatever is appropriate.
-
-If Belux Pro Mode is set to Easy Mode, these will show up for all targets that do not have mode C set as well.
+Back-up TAGs only show up when belux easy mode is enabled, and provide a way to reference callsigns for uncorrelated callsigns
 
 <figure>
 
@@ -117,3 +113,9 @@ RIMCAS will show stage one and stage two warnings in a line above the tag, match
 Stage one alerts get orange, stage two gets red.
 This does not trigger an error border.
 The tag cannot be dragged by the RIMCAS text, even if the border expands to surround it.
+
+
+## ALT mode
+
+ALT mode can be triggered by holding ALT (doh). 
+This makes all TAGs behave as if fully correlated, aka. they show in full for all targets, ignoring filters.
