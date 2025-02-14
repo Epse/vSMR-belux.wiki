@@ -119,3 +119,14 @@ The tag cannot be dragged by the RIMCAS text, even if the border expands to surr
 
 ALT mode can be triggered by holding ALT (doh). 
 This makes all TAGs behave as if fully correlated, aka. they show in full for all targets, ignoring filters.
+
+## Context Menu
+
+As of v1.12.0, right clicking a radar target no longer spins the label (why was that a feature??).
+Instead, a context menu opens, currently featuring three actions.
+Release and Acquire work as more easily accessible versions of the menu bar actions,
+except they also show whether they already active by appearing as XRelease or XAcquire and toggling said state.
+The Land / XLand button toggles the landing clearance state already described above,
+so that it can be changed outside of TopSky or the strip.
+
+The context menu is closed by clicking on empty space or changing the ASEL aircraft.
