@@ -129,8 +129,8 @@ As an example, `0x12` refers to ALT and should be entered as `18`.
 
 As of v1.12.0, right clicking a radar target no longer spins the label (why was that a feature??).
 Instead, a context menu opens, currently featuring three actions.
-Release and Acquire work as more easily accessible versions of the menu bar actions,
-except they also show whether they already active by appearing as XRelease or XAcquire and toggling said state.
+Drop and Acquire work as more easily accessible versions of the menu bar actions,
+except they also show whether they already active by appearing as XDrop or XAcquire and toggling said state.
 The Land / XLand button toggles the landing clearance state already described above,
 so that it can be changed outside of TopSky or the strip.
 
