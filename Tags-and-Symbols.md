@@ -120,6 +120,11 @@ The tag cannot be dragged by the RIMCAS text, even if the border expands to surr
 ALT mode can be triggered by holding ALT (doh). 
 This makes all TAGs behave as if fully correlated, aka. they show in full for all targets, ignoring filters.
 
+You may change they keycode used to trigger ALT mode using the command `.smr alt-mode <keycode>`.
+This value is stored in the ASR, all values from [this table](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) are acceptable.
+Do note that this table specifies _hexadecimal_ values, whereas the command requires _decimal_.
+As an example, `0x12` refers to ALT and should be entered as `18`.
+
 ## Context Menu
 
 As of v1.12.0, right clicking a radar target no longer spins the label (why was that a feature??).
