@@ -37,6 +37,19 @@ Either of these can be manually acquired or released by using the Target menu in
 <figcaption>A larger aircraft showing a secondary (mode C) target symbol</figcaption>
 </figure>
 
+### Predicted Track Lines
+
+vSMR always shows a track line for correlated radar returns.
+This line shows how far the target will move in a specific number of seconds.
+The default is 15 seconds and fairly close to IRL, but you may wish to change this via the menu,
+under Target, Predicted Track Line.
+
+There you will also find an option "Always".
+With this toggled on, the line will always be drawn even for stationary targets,
+so you can get an idea of where they are pointing.
+This is not a realistic option,
+but may be useful when realistic radar returns are enabled in the future.
+
 ## Tags
 
 ### Back-up Tags
