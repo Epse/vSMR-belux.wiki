@@ -50,6 +50,16 @@ so you can get an idea of where they are pointing.
 This is not a realistic option,
 but may be useful when realistic radar returns are enabled in the future.
 
+<figure>
+
+<img width="1168" height="613" alt="Screenshot 2025-10-18 161419" src="https://github.com/user-attachments/assets/5c40eb06-c1e4-4048-9197-42d8c62db2c1" />
+<figcaption>
+Traffic on ELLX with the Always option enabled. Note the small lines from aircraft on stand like ANZ361,
+and the bigger lines from moving aircraft.
+</figcaption>
+</figure>
+
+
 ## Tags
 
 ### Back-up Tags
