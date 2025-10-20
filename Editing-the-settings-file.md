@@ -126,7 +126,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
         ["gate", "actype"]
         ```
         Defines a two line tag with the aircraft callsign on the first line and the assigned gate and type of the aircraft on the second line.
-        See Available Items for a list of options.
+        See [Available Items](#available-items) for a list of options.
 
     * `background_colour` - this second sub-settings group defines the background colour of the tag.
       * `r` - the red value of the RGB colour code from `0` to `255`.
