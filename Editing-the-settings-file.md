@@ -288,6 +288,9 @@ Once you are finished changing your settings, it is recommended that you validat
 
 ## Available Items
 
+Note that you can also put any string you like and it will be literally displayed.
+The `space` command is thus not much more than a convenience.
+
   * `callsign` - displays callsign & communication type
   * `groundstatus` - displays status of aircraft (e.g. PUSH, TAXI, DEPA)
   * `actype` - displays aircraft type
