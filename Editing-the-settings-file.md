@@ -309,3 +309,4 @@ Once you are finished changing your settings, it is recommended that you validat
   * `asid` - displays the assigned SID
   * `ssid` - displays abbreviated version of SID
   * `aalt` - displays assigned altitude
+  * `space` - A literal space
