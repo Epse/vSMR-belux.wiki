@@ -47,7 +47,7 @@ There you will also find an option "Always".
 With this toggled on, the line will always be drawn even for stationary targets,
 so you can get an idea of where they are pointing.
 This is not a realistic option,
-but may be useful when realistic radar returns are enabled in the future.
+but may be useful when determining orientation. You can also trigger this temporarily by using [Alt mode](#alt-mode)
 
 <figure>
 
