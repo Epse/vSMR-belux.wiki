@@ -2,8 +2,7 @@ This page will give an overview of the different radar returns, symbols, tags, c
 
 ## Radar targets
 
-The yellow plane-like shapes are primary ground radar returns
-In real life, these would look more like amorphous blobs, but for the VATSIM environment we chose to maintain the orientation information.
+The yellow amorphous blobs are primary ground radar returns. Much like real life, they don't much look like a plane because the wings don't reflect horizontal radar very well. The size and shape of the blob largely correlates to vertical stabiliser height, and fuselarge length.
 If you hover over them, a selector symbol appears, allowing you to select that radar target and associated flight plan with a click.
 Note [[TopSky-compatibility]] for those using TopSky.
 
