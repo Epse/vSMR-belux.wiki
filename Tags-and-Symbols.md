@@ -42,13 +42,18 @@ vSMR always shows a track line for correlated radar returns.
 This line shows how far the target will move in a specific number of seconds.
 The default is 15 seconds and fairly close to IRL, but you may wish to change this via the menu,
 under Target, Predicted Track Line.
-The inset window(s) use their separate value, which defaults to 30s. You find this under Target, Inset Speed Vector.
 
 There you will also find an option "Always".
 With this toggled on, the line will always be drawn even for stationary targets,
 so you can get an idea of where they are pointing.
 This is not a realistic option,
 but may be useful when determining orientation. You can also trigger this temporarily by using [Alt mode](#alt-mode)
+
+Under the Target menu, you will also find Airborne Speed Vector, with similar length options and an "In Main View" toggle.
+This determines the length of the speed vectors in the inset windows. If the toggle is on,
+it will also be used for airborne aircraft in the main radar overview.
+An aircraft is considered airborne for this purpose if it's elevation is more than 50ft above aerodrome elevation.
+Note that this is _not_ the same logic the tags follow to switch to airborne display.
 
 <figure>
 
